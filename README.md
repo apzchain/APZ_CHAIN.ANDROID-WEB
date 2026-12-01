@@ -1,7 +1,4 @@
-# APZ_CHAIN.ANDROID-WEB<div align="center">
-
-# apz-chain-android-web
-
+# APZ_CHAIN.ANDROID-WEB
 **Created with Pro Coding Studio**
 
 [![License](https://img.shields.io/github/license/apzchain/apz-chain-android-web?style=flat)](https://github.com/apzchain/apz-chain-android-web/blob/main/LICENSE)
